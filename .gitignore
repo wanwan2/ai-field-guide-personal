@@ -47,6 +47,7 @@ memory/
 my-notes/
 entities.json
 
+
 # Research data (large files)
 research_html/
 jobs/*.json

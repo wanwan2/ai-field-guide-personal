@@ -1,0 +1,26 @@
+wing: ai_engineering_field_guide_main
+rooms:
+- name: role
+  description: Files from role/
+- name: memory
+  description: Files from memory/
+- name: job_market
+  description: Files from job-market/
+- name: webinars
+  description: Files from webinars/
+- name: images
+  description: Files from images/
+- name: my_notes
+  description: Files from my-notes/
+- name: interview
+  description: Files from interview/
+- name: scripts
+  description: Files from scripts/
+- name: portfolio
+  description: Files from portfolio/
+- name: learning_paths
+  description: Files from learning-paths/
+- name: practice
+  description: Files from practice/
+- name: general
+  description: Files that don't fit other rooms

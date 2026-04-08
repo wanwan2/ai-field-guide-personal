@@ -1,0 +1,8 @@
+{
+  "name": "04-1-agent-branch",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
